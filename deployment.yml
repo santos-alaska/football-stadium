@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: football-stadium-app
+  labels:
+    app: football-stadium
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: football-stadium
+  template:
+    metadata:
+      labels:
+        app: football-stadium
+    spec:
+      containers:
+      - name: football-stadium-container
+        image: nwachukwuchukwuka123/football-stadium:latest
+        ports:
+        - containerPort: 80
