@@ -17,7 +17,7 @@ pipeline {
         }
         stage('Checkout from Git') {
             steps {
-                git branch: 'main', url: 'https://github.com/YourUsername/football-stadium.git'
+                git branch: 'main', url: 'https://github.com/santos-alaska/football-stadium.git'
                 sh 'ls -la'
             }
         }
